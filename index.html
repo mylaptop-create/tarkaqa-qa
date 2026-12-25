@@ -1,0 +1,1472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarka Unlimited — Community Q&A</title>
+  <meta name="description" content="Community Q&A compiled from the public X/Twitter post announcing Tarka Unlimited (DeepSeek V4.1 Flash).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fafafa;
+      --bg-subtle: #f4f4f5;
+      --surface: #ffffff;
+      --surface-hover: #fcfcfc;
+      --text: #171717;
+      --text-muted: #666666;
+      --text-faint: #8a8a8a;
+      --border: #e5e5e5;
+      --border-strong: #d4d4d4;
+      --accent: #000000;
+      --accent-soft: #f0f0f0;
+      --badge-bg: #171717;
+      --badge-text: #ffffff;
+      --badge-muted-bg: #f4f4f5;
+      --badge-muted-text: #525252;
+      --official-bg: #ecfdf5;
+      --official-text: #065f46;
+      --official-border: #a7f3d0;
+      --note-bg: #fafafa;
+      --shadow: 0 1px 2px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.03);
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+      --focus: #0070f3;
+      --link: #171717;
+      --link-hover: #000000;
+      --input-bg: #ffffff;
+      --kbd-bg: #f4f4f5;
+      --stat-value: #111111;
+      --green: #16a34a;
+      --green-dot: #22c55e;
+    }
+    [data-theme="dark"] {
+      --bg: #0a0a0a;
+      --bg-subtle: #111111;
+      --surface: #141414;
+      --surface-hover: #191919;
+      --text: #ededed;
+      --text-muted: #a1a1a1;
+      --text-faint: #737373;
+      --border: #2a2a2a;
+      --border-strong: #3a3a3a;
+      --accent: #ffffff;
+      --accent-soft: #1f1f1f;
+      --badge-bg: #ededed;
+      --badge-text: #0a0a0a;
+      --badge-muted-bg: #1f1f1f;
+      --badge-muted-text: #d4d4d4;
+      --official-bg: #052e1c;
+      --official-text: #6ee7b7;
+      --official-border: #14532d;
+      --note-bg: #111111;
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.25);
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+      --focus: #3291ff;
+      --link: #ededed;
+      --link-hover: #ffffff;
+      --input-bg: #0f0f0f;
+      --kbd-bg: #1f1f1f;
+      --stat-value: #fafafa;
+      --green: #4ade80;
+      --green-dot: #4ade80;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--border-strong); }
+    a:hover { text-decoration-color: var(--text); }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    /* Header */
+    .site-header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(250,250,250,0.8);
+      backdrop-filter: saturate(180%) blur(12px);
+      -webkit-backdrop-filter: saturate(180%) blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+    [data-theme="dark"] .site-header {
+      background: rgba(10,10,10,0.8);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .logo-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--text);
+      color: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+    }
+    .brand-text { min-width: 0; }
+    .brand-name {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .btn-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      padding: 0;
+    }
+    .btn-icon:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-subtle);
+    }
+    .btn-icon:focus-visible, .search-input:focus-visible, .accordion-trigger:focus-visible, .filter-chip:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+    .btn-icon svg { width: 16px; height: 16px; display: block; }
+    .icon-sun, .icon-moon { display: none; }
+    [data-theme="light"] .icon-moon { display: block; }
+    [data-theme="dark"] .icon-sun { display: block; }
+    /* Hero */
+    .hero {
+      padding: 48px 0 28px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      letter-spacing: 0.01em;
+    }
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--green-dot);
+      box-shadow: 0 0 0 3px rgba(34,197,94,0.12);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .hero-lead {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text-muted);
+      max-width: 720px;
+    }
+    .hero-lead a { color: var(--text-muted); }
+    .hero-lead a:hover { color: var(--text); }
+    /* Stats */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 28px 0 0;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+    .stat-value {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--stat-value);
+      line-height: 1.2;
+    }
+    .stat-value.small {
+      font-size: 16px;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+    }
+    /* Section */
+    .section {
+      padding: 28px 0;
+    }
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .section-title-wrap { min-width: 0; }
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+    .section-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .section-desc {
+      margin: 6px 0 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    /* Source post card */
+    .post-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .post-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .post-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #333 0%, #111 100%);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 15px;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+    }
+    [data-theme="dark"] .avatar {
+      background: linear-gradient(180deg, #3a3a3a 0%, #1a1a1a 100%);
+    }
+    .author-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.2;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .verified {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    .author-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .post-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .meta-sep { color: var(--text-faint); }
+    .post-body {
+      font-size: 20px;
+      line-height: 1.6;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      margin: 0 0 20px;
+      max-width: 820px;
+    }
+    .post-body .price {
+      font-weight: 600;
+    }
+    .post-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .btn:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-subtle);
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    .btn-primary:hover {
+      background: var(--text);
+      color: var(--bg);
+      opacity: 0.88;
+      border-color: var(--text);
+    }
+    .btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+    /* Notes */
+    .notes-list {
+      display: grid;
+      gap: 12px;
+    }
+    .note-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .note-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .note-icon svg { width: 14px; height: 14px; }
+    .note-content { min-width: 0; flex: 1; }
+    .note-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+    .badge-official {
+      background: var(--official-bg);
+      color: var(--official-text);
+      border-color: var(--official-border);
+    }
+    .badge-neutral {
+      background: var(--badge-muted-bg);
+      color: var(--badge-muted-text);
+      border-color: var(--border);
+    }
+    .note-author {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .note-text {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text);
+    }
+    /* QA */
+    .qa-toolbar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1 1 280px;
+      min-width: 0;
+    }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-faint);
+      width: 15px;
+      height: 15px;
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      height: 40px;
+      padding: 0 14px 0 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--input-bg);
+      color: var(--text);
+      font-size: 14px;
+      font-family: inherit;
+      transition: all 0.15s ease;
+      outline: none;
+      min-width: 0;
+    }
+    .search-input::placeholder { color: var(--text-faint); }
+    .search-input:hover { border-color: var(--border-strong); }
+    .search-input:focus { border-color: var(--text-faint); }
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .filter-chip {
+      height: 34px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-family: inherit;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .filter-chip:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+    .filter-chip.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    .qa-count {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-left: auto;
+      white-space: nowrap;
+    }
+    .qa-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .qa-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: border-color 0.15s ease;
+    }
+    .qa-item:hover { border-color: var(--border-strong); }
+    .qa-item[hidden] { display: none !important; }
+    .accordion-trigger {
+      width: 100%;
+      text-align: left;
+      padding: 18px 20px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-family: inherit;
+      color: inherit;
+    }
+    .q-marker {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .q-content { flex: 1; min-width: 0; }
+    .q-text {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.6;
+      color: var(--text);
+      padding-right: 8px;
+    }
+    .q-meta {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .chevron {
+      width: 18px;
+      height: 18px;
+      color: var(--text-faint);
+      flex-shrink: 0;
+      margin-top: 3px;
+      transition: transform 0.2s ease;
+    }
+    .qa-item.open .chevron { transform: rotate(180deg); }
+    .accordion-panel {
+      display: none;
+      padding: 0 20px 20px 58px;
+    }
+    .qa-item.open .accordion-panel { display: block; }
+    .answer-box {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+    .answer-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .answer-label-text {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .a-text {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.75;
+      color: var(--text);
+      white-space: pre-wrap;
+    }
+    .a-by {
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .empty-state {
+      display: none;
+      padding: 40px 24px;
+      text-align: center;
+      border: 1px dashed var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .empty-state.visible { display: block; }
+    /* Footer */
+    .site-footer {
+      padding: 32px 0 48px;
+      border-top: 1px solid var(--border);
+      margin-top: 16px;
+    }
+    .footer-inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .footer-left p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    .footer-left p + p { margin-top: 4px; }
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      font-size: 13px;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .footer-links a:hover {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    /* Responsive */
+    @media (max-width: 900px) {
+      .stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .container { padding: 0 16px; }
+      .hero { padding: 32px 0 20px; }
+      .post-card { padding: 18px; }
+      .post-body { font-size: 17px; }
+      .stat-card { padding: 14px; }
+      .stat-value { font-size: 20px; }
+      .accordion-trigger { padding: 16px; }
+      .accordion-panel { padding: 0 16px 16px 16px; }
+      .q-marker { display: none; }
+      .qa-toolbar { flex-direction: column; align-items: stretch; }
+      .filter-group { width: 100%; }
+      .filter-chip { flex: 1; }
+      .qa-count { margin-left: 0; }
+      .header-inner { min-height: 56px; }
+      .brand-sub { display: none; }
+      .note-card { padding: 16px; }
+    }
+    @media (max-width: 420px) {
+      .stats-row { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .stat-value.small { font-size: 14px; }
+      .post-top { flex-direction: column; align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; scroll-behavior: auto !important; }
+    }
+  </style>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('tarka-qa-theme');
+        if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch(e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo-mark" aria-hidden="true">T</div>
+        <div class="brand-text">
+          <div class="brand-name">Tarka Unlimited</div>
+          <div class="brand-sub">Community Q&A from X</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="https://tarkahq.com/unlimited" target="_blank" rel="noopener noreferrer" aria-label="Visit tarkahq.com/unlimited">
+          <span>tarkahq.com</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+        <button class="btn-icon" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a7.5 7.5 0 1 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.22 4.22l1.77 1.77M17.01 17.01l1.77 1.77M2 12h2.5M19.5 12H22M4.22 19.78l1.77-1.77M17.01 6.99l1.77-1.77"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>Compiled from public replies on X · Last checked Dec 25, 2026 · 5:25 PM IST</span></div>
+        <h1 id="page-title">Tarka Unlimited — Community Q&A</h1>
+        <p class="hero-lead">
+          A clean summary of questions and official answers from the
+          <a href="https://x.com/lukashimsel/status/2136019791336948140" target="_blank" rel="noopener noreferrer">X post announcing Tarka Unlimited</a>.
+          Compiled from 200+ replies and sub-replies in the thread — pricing, limits, performance, data retention, API compatibility, and what "unlimited" actually means.
+        </p>
+
+        <div class="stats-row" aria-label="Summary stats">
+          <div class="stat-card">
+            <div class="stat-label">Questions</div>
+            <div class="stat-value" id="stat-questions">—</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Official answers</div>
+            <div class="stat-value" id="stat-official">—</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Model</div>
+            <div class="stat-value small">DeepSeek V4.1 Flash</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Price</div>
+            <div class="stat-value small">रु 1,499 / $10 <span style="font-weight:500;color:var(--text-muted);font-size:0.85em;">per month</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="source-title">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <div class="section-kicker">Source</div>
+            <h2 class="section-title" id="source-title">The original post</h2>
+            <p class="section-desc">Context for the Q&A below.</p>
+          </div>
+        </div>
+
+        <article class="post-card">
+          <div class="post-top">
+            <div class="post-author">
+              <div class="avatar" aria-hidden="true">LH</div>
+              <div>
+                <div class="author-name">
+                  <span>Lukas Himsel</span>
+                  <span class="verified" title="Source author" aria-label="Source author">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 14.9 5.1 18.4 5.6 18.9 9.1 21 12l-2.1 2.9-.5 3.5-3.5.5L12 21l-2.9-2.1-3.5-.5-.5-3.5L3 12l2.1-2.9.5-3.5 3.5-.5L12 3Z"/><path d="m9 12 2 2 4-5"/></svg>
+                  </span>
+                </div>
+                <div class="author-meta">@lukashimsel</div>
+              </div>
+            </div>
+            <div class="post-meta">
+              <span>2:12 PM · Dec 24, 2026</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>41.7K views</span>
+            </div>
+          </div>
+
+          <p class="post-body">
+            Unlimited DeepSeek. <span class="price">रु 1,499 / $10 a month.</span> No token cap. No overage bill. No international card. DeepSeek V4.1 Flash, live on Tarka today. Go build something.
+          </p>
+
+          <div class="post-actions">
+            <a class="btn btn-primary" href="https://tarkahq.com/unlimited" target="_blank" rel="noopener noreferrer">
+              <span>Visit tarkahq.com/unlimited</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn" href="https://x.com/lukashimsel/status/2136019791336948140" target="_blank" rel="noopener noreferrer">
+              <span>View original post on X</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="notes-title">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <div class="section-kicker">Updates</div>
+            <h2 class="section-title" id="notes-title">Official notes &amp; announcements</h2>
+            <p class="section-desc">Direct follow-ups from the Tarka team in the thread.</p>
+          </div>
+        </div>
+        <div class="notes-list" id="notes-list"></div>
+      </section>
+
+      <section class="section" aria-labelledby="qa-title">
+        <div class="section-header">
+          <div class="section-title-wrap">
+            <div class="section-kicker">Community Q&amp;A</div>
+            <h2 class="section-title" id="qa-title">Questions from the thread</h2>
+            <p class="section-desc">Real questions from replies, with the best available answers.</p>
+          </div>
+        </div>
+
+        <div class="qa-toolbar">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="qa-search" class="search-input" type="search" placeholder="Filter questions (e.g. tok/s, concurrency, context…)" aria-label="Filter questions by text" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="filter-group" role="group" aria-label="Answer filter">
+            <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-chip" type="button" data-filter="official" aria-pressed="false">Official only</button>
+          </div>
+          <div class="qa-count" id="qa-count" aria-live="polite"></div>
+        </div>
+
+        <div class="qa-list" id="qa-list"></div>
+        <div class="empty-state" id="qa-empty">No questions match your filter. Try a different keyword.</div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p><strong style="color:var(--text); font-weight:600;">Source:</strong> <a href="https://x.com/lukashimsel/status/2136019791336948140" target="_blank" rel="noopener noreferrer">x.com/lukashimsel/status/2136019791336948140</a></p>
+        <p>Built from public X replies. This page is an unofficial community summary, not an official Tarka product page.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://tarkahq.com/unlimited" target="_blank" rel="noopener noreferrer">tarkahq.com/unlimited</a>
+        <a href="https://x.com/lukashimsel" target="_blank" rel="noopener noreferrer">@lukashimsel</a>
+        <a href="https://x.com/tarkahq" target="_blank" rel="noopener noreferrer">@tarkahq</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const DATA = {
+        "official_notes": [
+                {
+                        "author": "Lukas Himsel (@lukashimsel)",
+                        "text": "info: it is the latest 1214 model checkpoint",
+                        "type": "Official note"
+                },
+                {
+                        "author": "Lukas Himsel (@lukashimsel)",
+                        "text": "We're introducing elastic concurrency for Tarka Unlimited. You get 5 parallel requests by default. But when there's spare GPU capacity, we'll automatically let you burst beyond that. No extra charge. Why leave GPUs idle when your coding agents could be working?",
+                        "type": "Official announcement"
+                },
+                {
+                        "author": "Lukas Himsel (@lukashimsel)",
+                        "text": "Current Unlimited production stats across the last 1,000 requests: ⚡ TTFT (including queue): 1.3s P50 / 6.3s P95 · 🚀 Generation: 62 tok/s P50 / 100 tok/s P95. Measured under real customer traffic, including agentic coding workloads. Performance varies with context length and load. We're actively optimizing further!",
+                        "type": "Official stats"
+                },
+                {
+                        "author": "Tarka (@tarkahq)",
+                        "text": "if you encounter any problems with image uploads on our api - a fix is underway!",
+                        "type": "Official update"
+                },
+                {
+                        "author": "Lukas Himsel (@lukashimsel)",
+                        "text": "hey - I am sorry for the rocky start - can you check our throughput now? 5 concurrent requests with reasonable ttft should be possible again",
+                        "type": "Official follow-up (after early latency reports)"
+                }
+        ],
+        "qa": [
+                {
+                        "q": "What's the catch? What does \"unlimited\" actually mean?",
+                        "asked_by": "Prathamesh (@Prathamesh277), viktor (@v_ktrrr), thebinayghimire (@thebinayghimire), nextgenai_fr (@nextgenai_fr)",
+                        "a": "5 concurrent requests per seat, fair use applies. no monthly token cap or overage bill :) Also: 5 concurrent requests per seat, automatically bursting up to 20 when capacity allows; no rolling 5-hour or daily token budget — they limit concurrency instead.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Why do Indians have to pay extra? Make it Rs. 999 (for students at least).",
+                        "asked_by": "Akshay (@akshaytheflash)",
+                        "a": "it's ₹949/month in India before applicable taxes! appreciate the student pricing suggestion too 🤝 (And: that's Nepalese rupees 😄 — the रु 1,499 listed is NPR. India is ₹949/month.)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "$10 ≈ ₹930, not ₹1,499?",
+                        "asked_by": "Moin Khan (@KuttaPaak)",
+                        "a": "correct! रु 1,499 is NPR. Indian pricing is ₹949 🇮🇳 ($10/month is the USD price.)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Why 50% anti-discount for INR payers?",
+                        "asked_by": "hxki☯️ (@vhxki_)",
+                        "a": "that's Nepalese rupees 😄 India is ₹949/month!",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "How are you able to provide this at this price?",
+                        "asked_by": "Sanam Pakuwal (@sanampakuwal)",
+                        "a": "self-hosted inference, a single model and shared GPU capacity. keeping the product focused helps us keep pricing simple.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Too good to be true — if something like this was possible, wouldn't OpenCode and others do it as well?",
+                        "asked_by": "Zensi (@zensidotdev)",
+                        "a": "fair skepticism! we focus on a single model with a fixed concurrency limit. 5 parallel requests per seat, no monthly token cap. happy to answer any questions :)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Is there a 5-hour / daily limit?",
+                        "asked_by": "Kunal (@kunmath), ruleta (@_ruleta_)",
+                        "a": "no rolling 5-hour or daily token budget. we limit concurrency instead 🤝",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Is there a monthly token cap? How much can I use at 5 concurrent calls?",
+                        "asked_by": "Ayush (@aayushkrm), Devarsh Bhatt (@DoKoB0512)",
+                        "a": "there's no monthly token limit. the 5 refers to simultaneous requests, not total calls. we've also introduced elastic concurrency, so you can burst up to 20 when capacity allows 🚀 (Full details in the fair use policy: tarkahq.com/legal/unlimited)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Can I subscribe in Australia? Is there automatic fallback to paid tokens when capacity is exhausted?",
+                        "asked_by": "प्रज्ञान :) (@pandeypragyann)",
+                        "a": "no automatic fallback to paid tokens when capacity is exhausted. Australia isn't listed but card payments via stripe should work.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Can I get a free trial (month/week) or a 30-minute test?",
+                        "asked_by": "Kaif Ashraf (@aikaif7), Toxic (@IIIPROIII)",
+                        "a": "you can try Flash through our pay-as-you-go API before committing to a monthly subscription. appreciate the suggestion for a short trial though!",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Would you offer a higher concurrency tier with a monthly token allowance?",
+                        "asked_by": "Vishal (@Vishal4u738)",
+                        "a": "interesting feedback. would you prefer a higher concurrency tier with a monthly token allowance? (Later: perfect timing — we just introduced elastic concurrency! you can now burst beyond 5 parallel requests whenever there's spare GPU capacity.)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Is this DeepSeek 1214 or 1017? Which checkpoint exactly?",
+                        "asked_by": "Prakash (@poudelprakash), Yash (@yxxshly), oneabdulshakoor (@oneabdulshakoor), Kishwor Dulal (@KishworDulal), st4nzfr (@st4nzfr), तेरो दादा (@TeroDada), What If Nepal (@WhatIfNepal)",
+                        "a": "it is the latest 1214 checkpoint — the latest edition! also uncensored. 1214 🫡",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Is it uncensored?",
+                        "asked_by": "kn9ightX (@ALISHKARKI14), sagiii (@sagstx), Pratik (@Som3one0)",
+                        "a": "yep! already included :) We're serving an uncensored version of the 1214 checkpoint. are you looking for a specific abliterated variant?",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "What does \"uncensored\" mean here? Are you using a non-official DeepSeek version (like the OpenUncensored build on HuggingFace)?",
+                        "asked_by": "Hollow Verity (@HollowVerity)",
+                        "a": "yes. (Serving an uncensored version of the 1214 checkpoint.) across our last 1,000 production requests we measured 62 tok/s P50 and 100 tok/s P95, with 1.3s median TTFT including queue time.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "What precision / quantization are you running? Original FP8 or additionally quantized (FP4)?",
+                        "asked_by": "NurA (@Nura_sec), Shwetanshu Mehta (@shwetanshu21), Tejas (@TweetsofTejas), adisin (@adisin), khagenrda7karki (@khagenrda7karki), Harshit Arora (@Harshit_1210), Veer Metri (@veermetri05)",
+                        "a": "We use mixed precision — standard among many inference providers. We preserve DeepSeek's native MXFP4 expert weights and use higher precision for other parts of the model. No additional blanket FP4 quantization. We are our own inference provider (@tarkahq).",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Do we get the full 1M context window, vision input, and adjustable reasoning effort?",
+                        "asked_by": "Nishant Dahal (@_nishantdahal_), awerqu (@awerqu_one)",
+                        "a": "DeepSeek V4.1 Flash has a 1M context window. we're running mixed precision with native MXFP4 expert weights. vision and adjustable reasoning are supported as well. yep, vision is supported too! 🫡",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "What's the output context size / max output tokens?",
+                        "asked_by": "Oganes (@ogns_), Dark (@EDark33661)",
+                        "a": "62 tok/s P50, 100 tok/s P95 across our last 1,000 production requests. 1M model context window. Max output is around 384K tokens per request based on current user testing. (Later: up to 393,216 output tokens on eligible routes.)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "What is the tok/s and TTFT? (And can you promise 250+ tok/s?)",
+                        "asked_by": "asu (@asupasuyo), AI loops (@ai_loops67923), pranesh (@pranesh), janechicken123 (@janechicken123), Toxic (@IIIPROIII), nox (@hassan9224), ShresthChandan (@ShresthChandan), daom (@dayum456)",
+                        "a": "Current Unlimited production stats across the last 1,000 requests: ⚡ TTFT (including queue): 1.3s P50 / 6.3s P95 · 🚀 Generation: 62 tok/s P50 / 100 tok/s P95. Measured under real customer traffic, including agentic coding workloads. Performance varies with context length and load. We're actively optimizing further! Can't promise 250+ with our current chips yet.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Is it 10 t/s? That doesn't seem sustainable — couldn't someone just resell it?",
+                        "asked_by": "Jaro (@jaro3th)",
+                        "a": "we measured 62 tok/s P50 and 100 tok/s P95 across our last 1,000 production requests. raw API resale isn't permitted under our standard fair use policy either :)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "TPS > 100?",
+                        "asked_by": "stan (@st4nzfr)",
+                        "a": "thanks stan! we're running DeepSeek V4.1 Flash. TPS should be > 100 for output; might drop in peak times 🤝",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Tested the API: even with 1–2 concurrent requests, TTFT sat at 35–42s (vs <1s on official DeepSeek API). Requests waiting >45s dropped with HTTP 429: seat_queue_timeout. Decode speed is fine once you get a seat — bottleneck looks like the shared seat queue.",
+                        "asked_by": "BingZ (@bingbingzh)",
+                        "a": "hey - I am sorry for the rocky start - can you check our throughput now? 5 concurrent requests with reasonable ttft should be possible again",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "BingZ follow-up: \"I can't. It's already cancelled. Can I get a refund?\"",
+                        "asked_by": "BingZ (@bingbingzh)",
+                        "a": "sorry we let you down here. could you DM me your signup email? i'll personally look into your refund request. → update: found your account without the email address. refund done.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Very, very slow API response — ran all night and only some requests completed.",
+                        "asked_by": "SM TECH (@SMTECHYT)",
+                        "a": "Hey, we had some stability issues earlier today but now our inference is nice and speedy. Would love to win you over as subscriber 🙌 Later (still slow): sorry to hear it's happening again. could you DM me your latest request IDs and approximate timestamps? want to understand exactly what's happening on your end.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "What is \"⚠ Retry due · attempt 2 · seat_queue_timeout\"?",
+                        "asked_by": "Arvaidas Rekis (@ArvaidasRe47660)",
+                        "a": "Hey man, sorry for the rocky start - can you let me know if this error persists?",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Is there a high-throughput / \"Fast\" variant (300–400+ TPS) on the $10 plan?",
+                        "asked_by": "Galuh Budi (@galuh1300d)",
+                        "a": "this subscription covers DeepSeek V4.1 Flash at $10/month. which Fast variant are you referring to? → Later: we're optimizing for affordable unlimited usage and 70t/s median. curious what workloads you're running at 300–400 TPS?",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "What TPS are you targeting? Someone said 2 TPS / fair-use limited?",
+                        "asked_by": "nextgenai_fr (@nextgenai_fr)",
+                        "a": "definitely aiming higher than 2 TPS. 5 concurrent requests per seat, bursting up to 20 when capacity allows. no monthly token cap. full fair use policy: tarkahq.com/legal/unlimited. we had a bit lower TPS yesterday but are working hard on ~70t/s sustained.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Concurrency? ZDR? Req/min?",
+                        "asked_by": "Yash (@iknow_smth)",
+                        "a": "no req per min - we just check for concurrency. 5 concurrent requests per seat, automatically bursting up to 20 when capacity allows. prompt and output retention is off by default.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "What are the exact rate/concurrency limits? (RPM, queue, burst)",
+                        "asked_by": "kn9ightX (@ALISHKARKI14), Parshu (@Parshu190412), Bob from Accounting (@OpenClawCentral)",
+                        "a": "- 5 standard concurrent requests per seat\n- Up to 20 concurrent requests with elastic capacity\n- 20 additional queued requests\n- 45-second maximum queue wait\n- No explicit fixed RPM limits.\n\nOn the 64 ceiling: 64 was a shared concurrency ceiling per organisation on Tarka for the Flash model. each seat's first 5 requests take priority over elastic capacity. we removed this limit to allow for bigger parallel team usage.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "5 parallel requests — does that mean 5 parallel agents or 5 parallel tool calls?",
+                        "asked_by": "Tejas (@TweetsofTejas)",
+                        "a": "5 simultaneous inference requests per seat, regardless of how many agents you run. we just introduced elastic concurrency too 🚀",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "5 concurrent requests is a deal breaker — I sometimes run 40 sub-agents. Make it at least 20 (can cap tokens at ~$100).",
+                        "asked_by": "Vishal (@Vishal4u738)",
+                        "a": "interesting feedback. would you prefer a higher concurrency tier with a monthly token allowance? → perfect timing haha, we just introduced elastic concurrency! you can now burst beyond 5 parallel requests whenever there's spare GPU capacity. appreciate the feedback on speed too 🤝",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Is the entire global Flash pool capped at 64 concurrent requests total across all users?",
+                        "asked_by": "Bob from Accounting (@OpenClawCentral)",
+                        "a": "64 was a shared concurrency ceiling per organisation on Tarka for the Flash model. each seat's first 5 requests take priority over elastic capacity. we removed this limit to allow for bigger parallel team usage.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "The docs examples don't work: documented base URL tarka.rest/api/inference/… returns 404, and model ID \"deepseek-v4-1-flash\" returns model_not_available.",
+                        "asked_by": "Ruiduobao (@ruiduobao)",
+                        "a": "thanks for flagging this and for the detailed writeup! the docs now show the correct base URL and model ID. sorry for the friction getting started 🙏 (Working base URL: tarka.rest/v1 · actual model ID: deepseek-v4.1-flash)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "At what token speed, and can I use it with any harness?",
+                        "asked_by": "Ayush (@aayushkrm)",
+                        "a": "62 tok/s median across our last 1,000 production requests! you can use it with harnesses that support custom OpenAI-compatible endpoints.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Is it an API or an App?",
+                        "asked_by": "No Body (@SOntheotherside)",
+                        "a": "API 😎 this is our api url: tarka.rest",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Does this have an Anthropic messages endpoint? I want to use Claude Code.",
+                        "asked_by": "nicollo (@igetduplicates)",
+                        "a": "currently our documented endpoints are OpenAI-compatible Chat Completions and Responses at tarka.rest/v1. are you looking to use it with Claude Code? → gotcha! native Claude Code integration isn't listed in our setup guide yet. OpenCode, Pi and Oh My Pi are supported directly through our CLI. appreciate the feedback 🤝",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "What model/agent is under the hood — is it OpenCode?",
+                        "asked_by": "Krishna Kumar (@krishnakumarjnk)",
+                        "a": "we run our own inference infrastructure. OpenCode is one of the coding agents you can connect to our API 🤝",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Tested: max_tokens is capped at 32768 (32769 returns max_tokens_too_large). Could the docs list full specs (context, max output, modalities, reasoning effort, concurrency)?",
+                        "asked_by": "Donz1n (@donz1n666)",
+                        "a": "genuinely helpful feedback. agreed, you shouldn't have to discover these limits through trial and error. appreciate you testing this! A fix is deployed.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "ZDR? What are the data handling / retention terms?",
+                        "asked_by": "hxki / Yash (@iknow_smth), Bhanwar Singh Shekhawat (@CS_Rathore6969), jaro3th (@jaro3th), Mohit (@imohitmayank), Prabin (@Prab1n_)",
+                        "a": "yes - zero prompt and output retention by default on our own fleet. we keep operational metadata for billing and monitoring. full details: Data handling and zero data retention (tarkahq.com). Prabin also asked about Nepal: we have compute in Nepal and use global infrastructure as well; on our own fleet, prompts and outputs aren't retained by default.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Evaluating Tarka Unlimited (~20B tokens/mo) — can you share the written fair-use policy (RPM/TPM, ban triggers, multi-seat pool behavior), partner/region routing, and ZDR terms?",
+                        "asked_by": "Kanishk Bakshi (@Kanishk_club)",
+                        "a": "hey Kanishk! happy to discuss your workload directly given the volume. we self-host inference, with 5 standard concurrent requests per seat and elastic capacity up to 20. DM me! (Tarka Unlimited fair use policy linked: tarkahq.com/legal/unlimited)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Wow! What are the FUP / fair use details?",
+                        "asked_by": "Subash (@adhikarisubash0)",
+                        "a": "check this out: 5 concurrent requests per seat, no monthly token cap. full details here: Tarka Unlimited fair use policy (tarkahq.com/legal/unlimited).",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "So you're keeping data retention? No ZDR? And if prompts aren't retained, how do you track resale?",
+                        "asked_by": "Jaro (@jaro3th)",
+                        "a": "we don't retain prompts or outputs by default. we keep operational metadata for billing and monitoring. full details on retention and provider policies (tarkahq.com). Raw API resale isn't permitted under our standard fair use policy.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Is inference in Nepal? Do servers / compute reside within Nepal?",
+                        "asked_by": "Avinash (@hardfire), Prabin (@Prab1n_)",
+                        "a": "Yep, we have compute in Nepal but we currently still rely on global infra for best performance.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "I hope you won't disappear after a month or swap the model behind the scenes?",
+                        "asked_by": "Shahid (@shahidcodes)",
+                        "a": "We might swap to a newer checkpoint of DeepSeek - but only after announcing. Join our discord & we are super happy for your feedback!",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "I registered but it says \"Payment under review\" — do I need to do something? How long for approval?",
+                        "asked_by": "Firstname Lastname (@FirstnameL95088)",
+                        "a": "Hey can you DM me your sign up email? It should not usually happen. Sometimes this happens with card-country mismatches. Lmk if you are able to work now. → User: It's resolved, thanks Lukas. You contacted me via email.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "I'm unable to sign up — the email confirmation flow isn't working as expected. (Update: it worked after retry, but a friend's account was flagged too.)",
+                        "asked_by": "anudeep (@anudeeps0306), Astrozilian (@astrozilian), shubh (@shubh_197)",
+                        "a": "actually, just saw your account was flagged - can you try again and DM me if the problem persists? → anudeep: \"Thank you, it worked! However, the same issue is happening with my friend @shubh_197. Is there a reason their account is being flagged?\" → Lukas (1 min ago): \"@shubh_197 looking into it right now 🫡\"",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Stripe is blocking me from paying (using a US card in Nepal with Australia as location). Is there anything you can do?",
+                        "asked_by": "shyam (@shyam_s43)",
+                        "a": "dipanker (@therealdipanker): haven't heard that before - you're in Nepal right? Wonder if @stripe just flags the IP. (No further official resolution posted in thread.)",
+                        "answered_by": "dipanker (@therealdipanker) — Tarka",
+                        "official": false
+                },
+                {
+                        "q": "Why should I trust this / how is it different from other providers?",
+                        "asked_by": "Zensi (@zensidotdev), Sushil Basyal (@sushilbasyal01)",
+                        "a": "fair skepticism! we focus on a single model with a fixed concurrency limit. 5 parallel requests per seat, no monthly token cap. happy to answer any questions :)",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Open weights / open-source angle?",
+                        "asked_by": "sidftw (@sidftw1)",
+                        "a": "this is why i'm so bullish on open weights. the more options builders have, the better.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Do you have to be in Nepal to buy this? Is it really available with Nepali payments?",
+                        "asked_by": "L4X (@arunL4X)",
+                        "a": "Exactly. Nepali payments, unlimited tokens. Can't wait to see what Nepal builds 🇳🇵",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Unlimited DeepSeek pricing in India vs Nepal?",
+                        "asked_by": "Akshay (@akshaytheflash), Moin Khan (@KuttaPaak)",
+                        "a": "रु 1,499 is NPR (Nepal). ₹949/month in India before applicable taxes. $10/month USD.",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                },
+                {
+                        "q": "Compared to OpenScale, is performance more stable? OpenScale is about to expire, very unstable — basically 34 tok/s, can't use long-term. (translated from Chinese)",
+                        "asked_by": "JackXu (@JackXu91037941)",
+                        "a": "No official reply captured yet (checked 4:05 PM IST, Dec 25). Official production stats on record: 62 tok/s P50 / 100 tok/s P95, TTFT 1.3s P50 / 6.3s P95 across the last 1,000 requests; the team says it is working hard on ~70 t/s sustained.",
+                        "answered_by": "—",
+                        "official": false
+                },
+                {
+                        "q": "Your website has been broken — I cannot register a new account.",
+                        "asked_by": "Harry X (@harry_x_coder)",
+                        "a": "No official reply captured yet (checked 4:05 PM IST, Dec 25). Related official replies: signup/email-confirmation trouble was handled case-by-case (Lukas asked users to retry / DM signup email), and the docs base-URL/model-ID issues were fixed after being flagged.",
+                        "answered_by": "—",
+                        "official": false
+                },
+                {
+                        "q": "Real-world experience: how fast does it feel in practice?",
+                        "asked_by": "Community user report — asitis (@rifeash)",
+                        "a": "i am getting around 40-100 tps comfortably. And i just paid in Nepali Rupees. This is real value.",
+                        "answered_by": "Community report (@rifeash)",
+                        "official": false
+                },
+                {
+                        "q": "A friend's signup is also being flagged — is there a reason accounts get flagged during signup?",
+                        "asked_by": "anudeep (@anudeeps0306) on behalf of shubh (@shubh_197)",
+                        "a": "@shubh_197 looking into it right now 🫡",
+                        "answered_by": "Lukas Himsel (@lukashimsel)",
+                        "official": true
+                }
+        ]
+};
+      const $ = (s, ctx=document) => ctx.querySelector(s);
+      const $$ = (s, ctx=document) => Array.from(ctx.querySelectorAll(s));
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      // Theme
+      const root = document.documentElement;
+      const toggle = $('#theme-toggle');
+      const stored = (() => { try { return localStorage.getItem('tarka-qa-theme'); } catch(e) { return null; } })();
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const initial = stored || (prefersDark ? 'dark' : 'light');
+      setTheme(initial, false);
+
+      function setTheme(theme, persist) {
+        root.setAttribute('data-theme', theme);
+        const next = theme === 'dark' ? 'light' : 'dark';
+        toggle.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        toggle.title = 'Switch to ' + next + ' mode';
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0a0a0a' : '#fafafa');
+        if (persist) {
+          try { localStorage.setItem('tarka-qa-theme', theme); } catch(e) {}
+        }
+      }
+
+      toggle.addEventListener('click', function () {
+        const current = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        setTheme(current === 'dark' ? 'light' : 'dark', true);
+      });
+
+      // Stats
+      const total = DATA.qa.length;
+      const officialCount = DATA.qa.filter(x => x.official).length;
+      $('#stat-questions').textContent = String(total);
+      $('#stat-official').textContent = String(officialCount);
+
+      // Notes
+      const notesList = $('#notes-list');
+      const noteIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10Z"/><path d="m9 12 2 2 4-5"/></svg>';
+      notesList.innerHTML = DATA.official_notes.map(note => {
+        return '<div class="note-card">' +
+          '<div class="note-icon">' + noteIcon + '</div>' +
+          '<div class="note-content">' +
+            '<div class="note-top">' +
+              '<span class="badge badge-official">Official</span>' +
+              '<span class="badge badge-neutral">' + escapeHtml(note.type) + '</span>' +
+              '<span class="note-author">' + escapeHtml(note.author) + '</span>' +
+            '</div>' +
+            '<p class="note-text">' + escapeHtml(note.text) + '</p>' +
+          '</div>' +
+        '</div>';
+      }).join('');
+
+      // QA
+      const qaList = $('#qa-list');
+      const qaEmpty = $('#qa-empty');
+      const qaCount = $('#qa-count');
+      const searchInput = $('#qa-search');
+      const filterChips = $$('.filter-chip');
+      let activeFilter = 'all';
+
+      function renderQA() {
+        qaList.innerHTML = DATA.qa.map((item, index) => {
+          const id = 'qa-' + index;
+          const panelId = 'panel-' + index;
+          const officialBadge = item.official
+            ? '<span class="badge badge-official">Official answer</span>'
+            : '<span class="badge badge-neutral">Community / related</span>';
+          const answeredBy = item.answered_by && item.answered_by !== '—'
+            ? '<div class="a-by">Answered by ' + escapeHtml(item.answered_by) + '</div>'
+            : '';
+          return '<article class="qa-item" data-official="' + (item.official ? 'true' : 'false') + '" data-search="' + escapeHtml((item.q + ' ' + item.a + ' ' + item.asked_by + ' ' + item.answered_by).toLowerCase()) + '">' +
+            '<button class="accordion-trigger" id="' + id + '" aria-expanded="false" aria-controls="' + panelId + '" type="button">' +
+              '<span class="q-marker" aria-hidden="true">Q</span>' +
+              '<div class="q-content">' +
+                '<p class="q-text">' + escapeHtml(item.q) + '</p>' +
+                '<div class="q-meta">' +
+                  '<span>Asked by ' + escapeHtml(item.asked_by) + '</span>' +
+                  (item.official ? '<span class="meta-sep" aria-hidden="true">·</span><span style="color:var(--official-text);">Official</span>' : '') +
+                '</div>' +
+              '</div>' +
+              '<svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>' +
+            '</button>' +
+            '<div class="accordion-panel" id="' + panelId + '" role="region" aria-labelledby="' + id + '">' +
+              '<div class="answer-box">' +
+                '<div class="answer-label">' +
+                  '<span class="answer-label-text">Answer</span>' +
+                  officialBadge +
+                '</div>' +
+                '<p class="a-text">' + escapeHtml(item.a) + '</p>' +
+                answeredBy +
+              '</div>' +
+            '</div>' +
+          '</article>';
+        }).join('');
+      }
+
+      function applyFilters() {
+        const term = searchInput.value.trim().toLowerCase();
+        const items = $$('.qa-item', qaList);
+        let visible = 0;
+        items.forEach(item => {
+          const matchesFilter = activeFilter === 'all' ? true : item.getAttribute('data-official') === 'true';
+          const hay = item.getAttribute('data-search') || '';
+          const matchesSearch = !term || hay.indexOf(term) !== -1;
+          const show = matchesFilter && matchesSearch;
+          item.hidden = !show;
+          if (show) visible++;
+        });
+        qaCount.textContent = visible + ' of ' + total + ' shown';
+        qaEmpty.classList.toggle('visible', visible === 0);
+      }
+
+      renderQA();
+      applyFilters();
+
+      // Accordion behavior (event delegation)
+      qaList.addEventListener('click', function (e) {
+        const btn = e.target.closest('.accordion-trigger');
+        if (!btn) return;
+        const item = btn.closest('.qa-item');
+        const isOpen = item.classList.contains('open');
+        item.classList.toggle('open', !isOpen);
+        btn.setAttribute('aria-expanded', String(!isOpen));
+      });
+
+      // Keyboard support is native for buttons.
+
+      // Filters
+      filterChips.forEach(chip => {
+        chip.addEventListener('click', function () {
+          activeFilter = chip.getAttribute('data-filter');
+          filterChips.forEach(c => {
+            const on = c === chip;
+            c.classList.toggle('active', on);
+            c.setAttribute('aria-pressed', String(on));
+          });
+          applyFilters();
+        });
+      });
+
+      // Search
+      let searchTimer = null;
+      searchInput.addEventListener('input', function () {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(applyFilters, 80);
+      });
+
+      // Allow Escape to clear search
+      searchInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && searchInput.value) {
+          searchInput.value = '';
+          applyFilters();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
