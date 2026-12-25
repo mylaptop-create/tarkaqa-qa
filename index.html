@@ -771,7 +771,7 @@
   <main>
     <div class="container">
       <section class="hero" aria-labelledby="page-title">
-        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>Compiled from public replies on X · Last checked Dec 25, 2026 · 5:25 PM IST</span></div>
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>Compiled from public replies on X · Last checked Dec 25, 2026 · 6:37 PM IST</span></div>
         <h1 id="page-title">Tarka Unlimited — Community Q&A</h1>
         <p class="hero-lead">
           A clean summary of questions and official answers from the
@@ -825,7 +825,7 @@
             <div class="post-meta">
               <span>2:12 PM · Dec 24, 2026</span>
               <span class="meta-sep" aria-hidden="true">·</span>
-              <span>41.7K views</span>
+              <span>41.9K views</span>
             </div>
           </div>
 
@@ -900,414 +900,407 @@
   <script>
     (function () {
       const DATA = {
-        "official_notes": [
-                {
-                        "author": "Lukas Himsel (@lukashimsel)",
-                        "text": "info: it is the latest 1214 model checkpoint",
-                        "type": "Official note"
-                },
-                {
-                        "author": "Lukas Himsel (@lukashimsel)",
-                        "text": "We're introducing elastic concurrency for Tarka Unlimited. You get 5 parallel requests by default. But when there's spare GPU capacity, we'll automatically let you burst beyond that. No extra charge. Why leave GPUs idle when your coding agents could be working?",
-                        "type": "Official announcement"
-                },
-                {
-                        "author": "Lukas Himsel (@lukashimsel)",
-                        "text": "Current Unlimited production stats across the last 1,000 requests: ⚡ TTFT (including queue): 1.3s P50 / 6.3s P95 · 🚀 Generation: 62 tok/s P50 / 100 tok/s P95. Measured under real customer traffic, including agentic coding workloads. Performance varies with context length and load. We're actively optimizing further!",
-                        "type": "Official stats"
-                },
-                {
-                        "author": "Tarka (@tarkahq)",
-                        "text": "if you encounter any problems with image uploads on our api - a fix is underway!",
-                        "type": "Official update"
-                },
-                {
-                        "author": "Lukas Himsel (@lukashimsel)",
-                        "text": "hey - I am sorry for the rocky start - can you check our throughput now? 5 concurrent requests with reasonable ttft should be possible again",
-                        "type": "Official follow-up (after early latency reports)"
-                }
-        ],
-        "qa": [
-                {
-                        "q": "What's the catch? What does \"unlimited\" actually mean?",
-                        "asked_by": "Prathamesh (@Prathamesh277), viktor (@v_ktrrr), thebinayghimire (@thebinayghimire), nextgenai_fr (@nextgenai_fr)",
-                        "a": "5 concurrent requests per seat, fair use applies. no monthly token cap or overage bill :) Also: 5 concurrent requests per seat, automatically bursting up to 20 when capacity allows; no rolling 5-hour or daily token budget — they limit concurrency instead.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Why do Indians have to pay extra? Make it Rs. 999 (for students at least).",
-                        "asked_by": "Akshay (@akshaytheflash)",
-                        "a": "it's ₹949/month in India before applicable taxes! appreciate the student pricing suggestion too 🤝 (And: that's Nepalese rupees 😄 — the रु 1,499 listed is NPR. India is ₹949/month.)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "$10 ≈ ₹930, not ₹1,499?",
-                        "asked_by": "Moin Khan (@KuttaPaak)",
-                        "a": "correct! रु 1,499 is NPR. Indian pricing is ₹949 🇮🇳 ($10/month is the USD price.)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Why 50% anti-discount for INR payers?",
-                        "asked_by": "hxki☯️ (@vhxki_)",
-                        "a": "that's Nepalese rupees 😄 India is ₹949/month!",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "How are you able to provide this at this price?",
-                        "asked_by": "Sanam Pakuwal (@sanampakuwal)",
-                        "a": "self-hosted inference, a single model and shared GPU capacity. keeping the product focused helps us keep pricing simple.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Too good to be true — if something like this was possible, wouldn't OpenCode and others do it as well?",
-                        "asked_by": "Zensi (@zensidotdev)",
-                        "a": "fair skepticism! we focus on a single model with a fixed concurrency limit. 5 parallel requests per seat, no monthly token cap. happy to answer any questions :)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Is there a 5-hour / daily limit?",
-                        "asked_by": "Kunal (@kunmath), ruleta (@_ruleta_)",
-                        "a": "no rolling 5-hour or daily token budget. we limit concurrency instead 🤝",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Is there a monthly token cap? How much can I use at 5 concurrent calls?",
-                        "asked_by": "Ayush (@aayushkrm), Devarsh Bhatt (@DoKoB0512)",
-                        "a": "there's no monthly token limit. the 5 refers to simultaneous requests, not total calls. we've also introduced elastic concurrency, so you can burst up to 20 when capacity allows 🚀 (Full details in the fair use policy: tarkahq.com/legal/unlimited)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Can I subscribe in Australia? Is there automatic fallback to paid tokens when capacity is exhausted?",
-                        "asked_by": "प्रज्ञान :) (@pandeypragyann)",
-                        "a": "no automatic fallback to paid tokens when capacity is exhausted. Australia isn't listed but card payments via stripe should work.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Can I get a free trial (month/week) or a 30-minute test?",
-                        "asked_by": "Kaif Ashraf (@aikaif7), Toxic (@IIIPROIII)",
-                        "a": "you can try Flash through our pay-as-you-go API before committing to a monthly subscription. appreciate the suggestion for a short trial though!",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Would you offer a higher concurrency tier with a monthly token allowance?",
-                        "asked_by": "Vishal (@Vishal4u738)",
-                        "a": "interesting feedback. would you prefer a higher concurrency tier with a monthly token allowance? (Later: perfect timing — we just introduced elastic concurrency! you can now burst beyond 5 parallel requests whenever there's spare GPU capacity.)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Is this DeepSeek 1214 or 1017? Which checkpoint exactly?",
-                        "asked_by": "Prakash (@poudelprakash), Yash (@yxxshly), oneabdulshakoor (@oneabdulshakoor), Kishwor Dulal (@KishworDulal), st4nzfr (@st4nzfr), तेरो दादा (@TeroDada), What If Nepal (@WhatIfNepal)",
-                        "a": "it is the latest 1214 checkpoint — the latest edition! also uncensored. 1214 🫡",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Is it uncensored?",
-                        "asked_by": "kn9ightX (@ALISHKARKI14), sagiii (@sagstx), Pratik (@Som3one0)",
-                        "a": "yep! already included :) We're serving an uncensored version of the 1214 checkpoint. are you looking for a specific abliterated variant?",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "What does \"uncensored\" mean here? Are you using a non-official DeepSeek version (like the OpenUncensored build on HuggingFace)?",
-                        "asked_by": "Hollow Verity (@HollowVerity)",
-                        "a": "yes. (Serving an uncensored version of the 1214 checkpoint.) across our last 1,000 production requests we measured 62 tok/s P50 and 100 tok/s P95, with 1.3s median TTFT including queue time.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "What precision / quantization are you running? Original FP8 or additionally quantized (FP4)?",
-                        "asked_by": "NurA (@Nura_sec), Shwetanshu Mehta (@shwetanshu21), Tejas (@TweetsofTejas), adisin (@adisin), khagenrda7karki (@khagenrda7karki), Harshit Arora (@Harshit_1210), Veer Metri (@veermetri05)",
-                        "a": "We use mixed precision — standard among many inference providers. We preserve DeepSeek's native MXFP4 expert weights and use higher precision for other parts of the model. No additional blanket FP4 quantization. We are our own inference provider (@tarkahq).",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Do we get the full 1M context window, vision input, and adjustable reasoning effort?",
-                        "asked_by": "Nishant Dahal (@_nishantdahal_), awerqu (@awerqu_one)",
-                        "a": "DeepSeek V4.1 Flash has a 1M context window. we're running mixed precision with native MXFP4 expert weights. vision and adjustable reasoning are supported as well. yep, vision is supported too! 🫡",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "What's the output context size / max output tokens?",
-                        "asked_by": "Oganes (@ogns_), Dark (@EDark33661)",
-                        "a": "62 tok/s P50, 100 tok/s P95 across our last 1,000 production requests. 1M model context window. Max output is around 384K tokens per request based on current user testing. (Later: up to 393,216 output tokens on eligible routes.)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "What is the tok/s and TTFT? (And can you promise 250+ tok/s?)",
-                        "asked_by": "asu (@asupasuyo), AI loops (@ai_loops67923), pranesh (@pranesh), janechicken123 (@janechicken123), Toxic (@IIIPROIII), nox (@hassan9224), ShresthChandan (@ShresthChandan), daom (@dayum456)",
-                        "a": "Current Unlimited production stats across the last 1,000 requests: ⚡ TTFT (including queue): 1.3s P50 / 6.3s P95 · 🚀 Generation: 62 tok/s P50 / 100 tok/s P95. Measured under real customer traffic, including agentic coding workloads. Performance varies with context length and load. We're actively optimizing further! Can't promise 250+ with our current chips yet.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Is it 10 t/s? That doesn't seem sustainable — couldn't someone just resell it?",
-                        "asked_by": "Jaro (@jaro3th)",
-                        "a": "we measured 62 tok/s P50 and 100 tok/s P95 across our last 1,000 production requests. raw API resale isn't permitted under our standard fair use policy either :)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "TPS > 100?",
-                        "asked_by": "stan (@st4nzfr)",
-                        "a": "thanks stan! we're running DeepSeek V4.1 Flash. TPS should be > 100 for output; might drop in peak times 🤝",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Tested the API: even with 1–2 concurrent requests, TTFT sat at 35–42s (vs <1s on official DeepSeek API). Requests waiting >45s dropped with HTTP 429: seat_queue_timeout. Decode speed is fine once you get a seat — bottleneck looks like the shared seat queue.",
-                        "asked_by": "BingZ (@bingbingzh)",
-                        "a": "hey - I am sorry for the rocky start - can you check our throughput now? 5 concurrent requests with reasonable ttft should be possible again",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "BingZ follow-up: \"I can't. It's already cancelled. Can I get a refund?\"",
-                        "asked_by": "BingZ (@bingbingzh)",
-                        "a": "sorry we let you down here. could you DM me your signup email? i'll personally look into your refund request. → update: found your account without the email address. refund done.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Very, very slow API response — ran all night and only some requests completed.",
-                        "asked_by": "SM TECH (@SMTECHYT)",
-                        "a": "Hey, we had some stability issues earlier today but now our inference is nice and speedy. Would love to win you over as subscriber 🙌 Later (still slow): sorry to hear it's happening again. could you DM me your latest request IDs and approximate timestamps? want to understand exactly what's happening on your end.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "What is \"⚠ Retry due · attempt 2 · seat_queue_timeout\"?",
-                        "asked_by": "Arvaidas Rekis (@ArvaidasRe47660)",
-                        "a": "Hey man, sorry for the rocky start - can you let me know if this error persists?",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Is there a high-throughput / \"Fast\" variant (300–400+ TPS) on the $10 plan?",
-                        "asked_by": "Galuh Budi (@galuh1300d)",
-                        "a": "this subscription covers DeepSeek V4.1 Flash at $10/month. which Fast variant are you referring to? → Later: we're optimizing for affordable unlimited usage and 70t/s median. curious what workloads you're running at 300–400 TPS?",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "What TPS are you targeting? Someone said 2 TPS / fair-use limited?",
-                        "asked_by": "nextgenai_fr (@nextgenai_fr)",
-                        "a": "definitely aiming higher than 2 TPS. 5 concurrent requests per seat, bursting up to 20 when capacity allows. no monthly token cap. full fair use policy: tarkahq.com/legal/unlimited. we had a bit lower TPS yesterday but are working hard on ~70t/s sustained.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Concurrency? ZDR? Req/min?",
-                        "asked_by": "Yash (@iknow_smth)",
-                        "a": "no req per min - we just check for concurrency. 5 concurrent requests per seat, automatically bursting up to 20 when capacity allows. prompt and output retention is off by default.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "What are the exact rate/concurrency limits? (RPM, queue, burst)",
-                        "asked_by": "kn9ightX (@ALISHKARKI14), Parshu (@Parshu190412), Bob from Accounting (@OpenClawCentral)",
-                        "a": "- 5 standard concurrent requests per seat\n- Up to 20 concurrent requests with elastic capacity\n- 20 additional queued requests\n- 45-second maximum queue wait\n- No explicit fixed RPM limits.\n\nOn the 64 ceiling: 64 was a shared concurrency ceiling per organisation on Tarka for the Flash model. each seat's first 5 requests take priority over elastic capacity. we removed this limit to allow for bigger parallel team usage.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "5 parallel requests — does that mean 5 parallel agents or 5 parallel tool calls?",
-                        "asked_by": "Tejas (@TweetsofTejas)",
-                        "a": "5 simultaneous inference requests per seat, regardless of how many agents you run. we just introduced elastic concurrency too 🚀",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "5 concurrent requests is a deal breaker — I sometimes run 40 sub-agents. Make it at least 20 (can cap tokens at ~$100).",
-                        "asked_by": "Vishal (@Vishal4u738)",
-                        "a": "interesting feedback. would you prefer a higher concurrency tier with a monthly token allowance? → perfect timing haha, we just introduced elastic concurrency! you can now burst beyond 5 parallel requests whenever there's spare GPU capacity. appreciate the feedback on speed too 🤝",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Is the entire global Flash pool capped at 64 concurrent requests total across all users?",
-                        "asked_by": "Bob from Accounting (@OpenClawCentral)",
-                        "a": "64 was a shared concurrency ceiling per organisation on Tarka for the Flash model. each seat's first 5 requests take priority over elastic capacity. we removed this limit to allow for bigger parallel team usage.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "The docs examples don't work: documented base URL tarka.rest/api/inference/… returns 404, and model ID \"deepseek-v4-1-flash\" returns model_not_available.",
-                        "asked_by": "Ruiduobao (@ruiduobao)",
-                        "a": "thanks for flagging this and for the detailed writeup! the docs now show the correct base URL and model ID. sorry for the friction getting started 🙏 (Working base URL: tarka.rest/v1 · actual model ID: deepseek-v4.1-flash)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "At what token speed, and can I use it with any harness?",
-                        "asked_by": "Ayush (@aayushkrm)",
-                        "a": "62 tok/s median across our last 1,000 production requests! you can use it with harnesses that support custom OpenAI-compatible endpoints.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Is it an API or an App?",
-                        "asked_by": "No Body (@SOntheotherside)",
-                        "a": "API 😎 this is our api url: tarka.rest",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Does this have an Anthropic messages endpoint? I want to use Claude Code.",
-                        "asked_by": "nicollo (@igetduplicates)",
-                        "a": "currently our documented endpoints are OpenAI-compatible Chat Completions and Responses at tarka.rest/v1. are you looking to use it with Claude Code? → gotcha! native Claude Code integration isn't listed in our setup guide yet. OpenCode, Pi and Oh My Pi are supported directly through our CLI. appreciate the feedback 🤝",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "What model/agent is under the hood — is it OpenCode?",
-                        "asked_by": "Krishna Kumar (@krishnakumarjnk)",
-                        "a": "we run our own inference infrastructure. OpenCode is one of the coding agents you can connect to our API 🤝",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Tested: max_tokens is capped at 32768 (32769 returns max_tokens_too_large). Could the docs list full specs (context, max output, modalities, reasoning effort, concurrency)?",
-                        "asked_by": "Donz1n (@donz1n666)",
-                        "a": "genuinely helpful feedback. agreed, you shouldn't have to discover these limits through trial and error. appreciate you testing this! A fix is deployed.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "ZDR? What are the data handling / retention terms?",
-                        "asked_by": "hxki / Yash (@iknow_smth), Bhanwar Singh Shekhawat (@CS_Rathore6969), jaro3th (@jaro3th), Mohit (@imohitmayank), Prabin (@Prab1n_)",
-                        "a": "yes - zero prompt and output retention by default on our own fleet. we keep operational metadata for billing and monitoring. full details: Data handling and zero data retention (tarkahq.com). Prabin also asked about Nepal: we have compute in Nepal and use global infrastructure as well; on our own fleet, prompts and outputs aren't retained by default.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Evaluating Tarka Unlimited (~20B tokens/mo) — can you share the written fair-use policy (RPM/TPM, ban triggers, multi-seat pool behavior), partner/region routing, and ZDR terms?",
-                        "asked_by": "Kanishk Bakshi (@Kanishk_club)",
-                        "a": "hey Kanishk! happy to discuss your workload directly given the volume. we self-host inference, with 5 standard concurrent requests per seat and elastic capacity up to 20. DM me! (Tarka Unlimited fair use policy linked: tarkahq.com/legal/unlimited)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Wow! What are the FUP / fair use details?",
-                        "asked_by": "Subash (@adhikarisubash0)",
-                        "a": "check this out: 5 concurrent requests per seat, no monthly token cap. full details here: Tarka Unlimited fair use policy (tarkahq.com/legal/unlimited).",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "So you're keeping data retention? No ZDR? And if prompts aren't retained, how do you track resale?",
-                        "asked_by": "Jaro (@jaro3th)",
-                        "a": "we don't retain prompts or outputs by default. we keep operational metadata for billing and monitoring. full details on retention and provider policies (tarkahq.com). Raw API resale isn't permitted under our standard fair use policy.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Is inference in Nepal? Do servers / compute reside within Nepal?",
-                        "asked_by": "Avinash (@hardfire), Prabin (@Prab1n_)",
-                        "a": "Yep, we have compute in Nepal but we currently still rely on global infra for best performance.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "I hope you won't disappear after a month or swap the model behind the scenes?",
-                        "asked_by": "Shahid (@shahidcodes)",
-                        "a": "We might swap to a newer checkpoint of DeepSeek - but only after announcing. Join our discord & we are super happy for your feedback!",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "I registered but it says \"Payment under review\" — do I need to do something? How long for approval?",
-                        "asked_by": "Firstname Lastname (@FirstnameL95088)",
-                        "a": "Hey can you DM me your sign up email? It should not usually happen. Sometimes this happens with card-country mismatches. Lmk if you are able to work now. → User: It's resolved, thanks Lukas. You contacted me via email.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "I'm unable to sign up — the email confirmation flow isn't working as expected. (Update: it worked after retry, but a friend's account was flagged too.)",
-                        "asked_by": "anudeep (@anudeeps0306), Astrozilian (@astrozilian), shubh (@shubh_197)",
-                        "a": "actually, just saw your account was flagged - can you try again and DM me if the problem persists? → anudeep: \"Thank you, it worked! However, the same issue is happening with my friend @shubh_197. Is there a reason their account is being flagged?\" → Lukas (1 min ago): \"@shubh_197 looking into it right now 🫡\"",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Stripe is blocking me from paying (using a US card in Nepal with Australia as location). Is there anything you can do?",
-                        "asked_by": "shyam (@shyam_s43)",
-                        "a": "dipanker (@therealdipanker): haven't heard that before - you're in Nepal right? Wonder if @stripe just flags the IP. (No further official resolution posted in thread.)",
-                        "answered_by": "dipanker (@therealdipanker) — Tarka",
-                        "official": false
-                },
-                {
-                        "q": "Why should I trust this / how is it different from other providers?",
-                        "asked_by": "Zensi (@zensidotdev), Sushil Basyal (@sushilbasyal01)",
-                        "a": "fair skepticism! we focus on a single model with a fixed concurrency limit. 5 parallel requests per seat, no monthly token cap. happy to answer any questions :)",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Open weights / open-source angle?",
-                        "asked_by": "sidftw (@sidftw1)",
-                        "a": "this is why i'm so bullish on open weights. the more options builders have, the better.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Do you have to be in Nepal to buy this? Is it really available with Nepali payments?",
-                        "asked_by": "L4X (@arunL4X)",
-                        "a": "Exactly. Nepali payments, unlimited tokens. Can't wait to see what Nepal builds 🇳🇵",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Unlimited DeepSeek pricing in India vs Nepal?",
-                        "asked_by": "Akshay (@akshaytheflash), Moin Khan (@KuttaPaak)",
-                        "a": "रु 1,499 is NPR (Nepal). ₹949/month in India before applicable taxes. $10/month USD.",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                },
-                {
-                        "q": "Compared to OpenScale, is performance more stable? OpenScale is about to expire, very unstable — basically 34 tok/s, can't use long-term. (translated from Chinese)",
-                        "asked_by": "JackXu (@JackXu91037941)",
-                        "a": "No official reply captured yet (checked 4:05 PM IST, Dec 25). Official production stats on record: 62 tok/s P50 / 100 tok/s P95, TTFT 1.3s P50 / 6.3s P95 across the last 1,000 requests; the team says it is working hard on ~70 t/s sustained.",
-                        "answered_by": "—",
-                        "official": false
-                },
-                {
-                        "q": "Your website has been broken — I cannot register a new account.",
-                        "asked_by": "Harry X (@harry_x_coder)",
-                        "a": "No official reply captured yet (checked 4:05 PM IST, Dec 25). Related official replies: signup/email-confirmation trouble was handled case-by-case (Lukas asked users to retry / DM signup email), and the docs base-URL/model-ID issues were fixed after being flagged.",
-                        "answered_by": "—",
-                        "official": false
-                },
-                {
-                        "q": "Real-world experience: how fast does it feel in practice?",
-                        "asked_by": "Community user report — asitis (@rifeash)",
-                        "a": "i am getting around 40-100 tps comfortably. And i just paid in Nepali Rupees. This is real value.",
-                        "answered_by": "Community report (@rifeash)",
-                        "official": false
-                },
-                {
-                        "q": "A friend's signup is also being flagged — is there a reason accounts get flagged during signup?",
-                        "asked_by": "anudeep (@anudeeps0306) on behalf of shubh (@shubh_197)",
-                        "a": "@shubh_197 looking into it right now 🫡",
-                        "answered_by": "Lukas Himsel (@lukashimsel)",
-                        "official": true
-                }
-        ]
-};
+                "official_notes": [
+                        {
+                                "author": "Lukas Himsel (@lukashimsel)",
+                                "text": "info: it is the latest 1214 model checkpoint",
+                                "type": "Official note"
+                        },
+                        {
+                                "author": "Lukas Himsel (@lukashimsel)",
+                                "text": "We're introducing elastic concurrency for Tarka Unlimited. You get 5 parallel requests by default. But when there's spare GPU capacity, we'll automatically let you burst beyond that. No extra charge. Why leave GPUs idle when your coding agents could be working?",
+                                "type": "Official announcement"
+                        },
+                        {
+                                "author": "Lukas Himsel (@lukashimsel)",
+                                "text": "Current Unlimited production stats across the last 1,000 requests: ⚡ TTFT (including queue): 1.3s P50 / 6.3s P95 · 🚀 Generation: 62 tok/s P50 / 100 tok/s P95. Measured under real customer traffic, including agentic coding workloads. Performance varies with context length and load. We're actively optimizing further!",
+                                "type": "Official stats"
+                        },
+                        {
+                                "author": "Tarka (@tarkahq)",
+                                "text": "if you encounter any problems with image uploads on our api - a fix is underway!",
+                                "type": "Official update"
+                        },
+                        {
+                                "author": "Lukas Himsel (@lukashimsel)",
+                                "text": "hey - I am sorry for the rocky start - can you check our throughput now? 5 concurrent requests with reasonable ttft should be possible again",
+                                "type": "Official follow-up (after early latency reports)"
+                        }
+                ],
+                "qa": [
+                        {
+                                "q": "What's the catch? What does \"unlimited\" actually mean?",
+                                "asked_by": "Prathamesh (@Prathamesh277), viktor (@v_ktrrr), thebinayghimire (@thebinayghimire), nextgenai_fr (@nextgenai_fr)",
+                                "a": "5 concurrent requests per seat, fair use applies. no monthly token cap or overage bill :) Also: 5 concurrent requests per seat, automatically bursting up to 20 when capacity allows; no rolling 5-hour or daily token budget — they limit concurrency instead.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Why do Indians have to pay extra? Make it Rs. 999 (for students at least).",
+                                "asked_by": "Akshay (@akshaytheflash)",
+                                "a": "it's ₹949/month in India before applicable taxes! appreciate the student pricing suggestion too 🤝 (And: that's Nepalese rupees 😄 — the रु 1,499 listed is NPR. India is ₹949/month.)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "$10 ≈ ₹930, not ₹1,499?",
+                                "asked_by": "Moin Khan (@KuttaPaak)",
+                                "a": "correct! रु 1,499 is NPR. Indian pricing is ₹949 🇮🇳 ($10/month is the USD price.)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Why 50% anti-discount for INR payers?",
+                                "asked_by": "hxki☯️ (@vhxki_)",
+                                "a": "that's Nepalese rupees 😄 India is ₹949/month!",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "How are you able to provide this at this price?",
+                                "asked_by": "Sanam Pakuwal (@sanampakuwal)",
+                                "a": "self-hosted inference, a single model and shared GPU capacity. keeping the product focused helps us keep pricing simple.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Too good to be true — if something like this was possible, wouldn't OpenCode and others do it as well?",
+                                "asked_by": "Zensi (@zensidotdev)",
+                                "a": "fair skepticism! we focus on a single model with a fixed concurrency limit. 5 parallel requests per seat, no monthly token cap. happy to answer any questions :)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Is there a 5-hour / daily limit?",
+                                "asked_by": "Kunal (@kunmath), ruleta (@_ruleta_)",
+                                "a": "no rolling 5-hour or daily token budget. we limit concurrency instead 🤝",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Is there a monthly token cap? How much can I use at 5 concurrent calls?",
+                                "asked_by": "Ayush (@aayushkrm), Devarsh Bhatt (@DoKoB0512)",
+                                "a": "there's no monthly token limit. the 5 refers to simultaneous requests, not total calls. we've also introduced elastic concurrency, so you can burst up to 20 when capacity allows 🚀 (Full details in the fair use policy: tarkahq.com/legal/unlimited)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Can I subscribe in Australia? Is there automatic fallback to paid tokens when capacity is exhausted?",
+                                "asked_by": "प्रज्ञान :) (@pandeypragyann)",
+                                "a": "no automatic fallback to paid tokens when capacity is exhausted. Australia isn't listed but card payments via stripe should work.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Can I get a free trial (month/week) or a 30-minute test?",
+                                "asked_by": "Kaif Ashraf (@aikaif7), Toxic (@IIIPROIII)",
+                                "a": "you can try Flash through our pay-as-you-go API before committing to a monthly subscription. appreciate the suggestion for a short trial though!",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Would you offer a higher concurrency tier with a monthly token allowance?",
+                                "asked_by": "Vishal (@Vishal4u738)",
+                                "a": "interesting feedback. would you prefer a higher concurrency tier with a monthly token allowance? (Later: perfect timing — we just introduced elastic concurrency! you can now burst beyond 5 parallel requests whenever there's spare GPU capacity.)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Is this DeepSeek 1214 or 1017? Which checkpoint exactly?",
+                                "asked_by": "Prakash (@poudelprakash), Yash (@yxxshly), oneabdulshakoor (@oneabdulshakoor), Kishwor Dulal (@KishworDulal), st4nzfr (@st4nzfr), तेरो दादा (@TeroDada), What If Nepal (@WhatIfNepal)",
+                                "a": "it is the latest 1214 checkpoint — the latest edition! also uncensored. 1214 🫡",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Is it uncensored?",
+                                "asked_by": "kn9ightX (@ALISHKARKI14), sagiii (@sagstx), Pratik (@Som3one0)",
+                                "a": "yep! already included :) We're serving an uncensored version of the 1214 checkpoint. are you looking for a specific abliterated variant?",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "What does \"uncensored\" mean here? Are you using a non-official DeepSeek version (like the OpenUncensored build on HuggingFace)?",
+                                "asked_by": "Hollow Verity (@HollowVerity)",
+                                "a": "yes. (Serving an uncensored version of the 1214 checkpoint.) across our last 1,000 production requests we measured 62 tok/s P50 and 100 tok/s P95, with 1.3s median TTFT including queue time.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "What precision / quantization are you running? Original FP8 or additionally quantized (FP4)?",
+                                "asked_by": "NurA (@Nura_sec), Shwetanshu Mehta (@shwetanshu21), Tejas (@TweetsofTejas), adisin (@adisin), khagenrda7karki (@khagenrda7karki), Harshit Arora (@Harshit_1210), Veer Metri (@veermetri05)",
+                                "a": "We use mixed precision — standard among many inference providers. We preserve DeepSeek's native MXFP4 expert weights and use higher precision for other parts of the model. No additional blanket FP4 quantization. We are our own inference provider (@tarkahq).",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Do we get the full 1M context window, vision input, and adjustable reasoning effort?",
+                                "asked_by": "Nishant Dahal (@_nishantdahal_), awerqu (@awerqu_one)",
+                                "a": "DeepSeek V4.1 Flash has a 1M context window. we're running mixed precision with native MXFP4 expert weights. vision and adjustable reasoning are supported as well. yep, vision is supported too! 🫡",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "What's the output context size / max output tokens?",
+                                "asked_by": "Oganes (@ogns_), Dark (@EDark33661)",
+                                "a": "62 tok/s P50, 100 tok/s P95 across our last 1,000 production requests. 1M model context window. Max output is around 384K tokens per request based on current user testing. (Later: up to 393,216 output tokens on eligible routes.)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "What is the tok/s and TTFT? (And can you promise 250+ tok/s?)",
+                                "asked_by": "asu (@asupasuyo), AI loops (@ai_loops67923), pranesh (@pranesh), janechicken123 (@janechicken123), Toxic (@IIIPROIII), nox (@hassan9224), ShresthChandan (@ShresthChandan), daom (@dayum456)",
+                                "a": "Current Unlimited production stats across the last 1,000 requests: ⚡ TTFT (including queue): 1.3s P50 / 6.3s P95 · 🚀 Generation: 62 tok/s P50 / 100 tok/s P95. Measured under real customer traffic, including agentic coding workloads. Performance varies with context length and load. We're actively optimizing further! Can't promise 250+ with our current chips yet.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Is it 10 t/s? That doesn't seem sustainable — couldn't someone just resell it?",
+                                "asked_by": "Jaro (@jaro3th)",
+                                "a": "we measured 62 tok/s P50 and 100 tok/s P95 across our last 1,000 production requests. raw API resale isn't permitted under our standard fair use policy either :)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "TPS > 100?",
+                                "asked_by": "stan (@st4nzfr)",
+                                "a": "thanks stan! we're running DeepSeek V4.1 Flash. TPS should be > 100 for output; might drop in peak times 🤝",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Tested the API: even with 1–2 concurrent requests, TTFT sat at 35–42s (vs <1s on official DeepSeek API). Requests waiting >45s dropped with HTTP 429: seat_queue_timeout. Decode speed is fine once you get a seat — bottleneck looks like the shared seat queue.",
+                                "asked_by": "BingZ (@bingbingzh)",
+                                "a": "hey - I am sorry for the rocky start - can you check our throughput now? 5 concurrent requests with reasonable ttft should be possible again",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "BingZ follow-up: \"I can't. It's already cancelled. Can I get a refund?\"",
+                                "asked_by": "BingZ (@bingbingzh)",
+                                "a": "sorry we let you down here. could you DM me your signup email? i'll personally look into your refund request. → update: found your account without the email address. refund done.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Very, very slow API response — ran all night and only some requests completed.",
+                                "asked_by": "SM TECH (@SMTECHYT)",
+                                "a": "Hey, we had some stability issues earlier today but now our inference is nice and speedy. Would love to win you over as subscriber 🙌 Later (still slow): sorry to hear it's happening again. could you DM me your latest request IDs and approximate timestamps? want to understand exactly what's happening on your end.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "What is \"⚠ Retry due · attempt 2 · seat_queue_timeout\"?",
+                                "asked_by": "Arvaidas Rekis (@ArvaidasRe47660)",
+                                "a": "Hey man, sorry for the rocky start - can you let me know if this error persists?",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Is there a high-throughput / \"Fast\" variant (300–400+ TPS) on the $10 plan?",
+                                "asked_by": "Galuh Budi (@galuh1300d)",
+                                "a": "this subscription covers DeepSeek V4.1 Flash at $10/month. which Fast variant are you referring to? → Later: we're optimizing for affordable unlimited usage and 70t/s median. curious what workloads you're running at 300–400 TPS?",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "What TPS are you targeting? Someone said 2 TPS / fair-use limited?",
+                                "asked_by": "nextgenai_fr (@nextgenai_fr)",
+                                "a": "definitely aiming higher than 2 TPS. 5 concurrent requests per seat, bursting up to 20 when capacity allows. no monthly token cap. full fair use policy: tarkahq.com/legal/unlimited. we had a bit lower TPS yesterday but are working hard on ~70t/s sustained.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Concurrency? ZDR? Req/min?",
+                                "asked_by": "Yash (@iknow_smth)",
+                                "a": "no req per min - we just check for concurrency. 5 concurrent requests per seat, automatically bursting up to 20 when capacity allows. prompt and output retention is off by default.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "What are the exact rate/concurrency limits? (RPM, queue, burst)",
+                                "asked_by": "kn9ightX (@ALISHKARKI14), Parshu (@Parshu190412), Bob from Accounting (@OpenClawCentral)",
+                                "a": "- 5 standard concurrent requests per seat\n- Up to 20 concurrent requests with elastic capacity\n- 20 additional queued requests\n- 45-second maximum queue wait\n- No explicit fixed RPM limits.\n\nOn the 64 ceiling: 64 was a shared concurrency ceiling per organisation on Tarka for the Flash model. each seat's first 5 requests take priority over elastic capacity. we removed this limit to allow for bigger parallel team usage.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "5 parallel requests — does that mean 5 parallel agents or 5 parallel tool calls?",
+                                "asked_by": "Tejas (@TweetsofTejas)",
+                                "a": "5 simultaneous inference requests per seat, regardless of how many agents you run. we just introduced elastic concurrency too 🚀",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "5 concurrent requests is a deal breaker — I sometimes run 40 sub-agents. Make it at least 20 (can cap tokens at ~$100).",
+                                "asked_by": "Vishal (@Vishal4u738)",
+                                "a": "interesting feedback. would you prefer a higher concurrency tier with a monthly token allowance? → perfect timing haha, we just introduced elastic concurrency! you can now burst beyond 5 parallel requests whenever there's spare GPU capacity. appreciate the feedback on speed too 🤝",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Is the entire global Flash pool capped at 64 concurrent requests total across all users?",
+                                "asked_by": "Bob from Accounting (@OpenClawCentral)",
+                                "a": "64 was a shared concurrency ceiling per organisation on Tarka for the Flash model. each seat's first 5 requests take priority over elastic capacity. we removed this limit to allow for bigger parallel team usage.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "The docs examples don't work: documented base URL tarka.rest/api/inference/… returns 404, and model ID \"deepseek-v4-1-flash\" returns model_not_available.",
+                                "asked_by": "Ruiduobao (@ruiduobao)",
+                                "a": "thanks for flagging this and for the detailed writeup! the docs now show the correct base URL and model ID. sorry for the friction getting started 🙏 (Working base URL: tarka.rest/v1 · actual model ID: deepseek-v4.1-flash)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "At what token speed, and can I use it with any harness?",
+                                "asked_by": "Ayush (@aayushkrm)",
+                                "a": "62 tok/s median across our last 1,000 production requests! you can use it with harnesses that support custom OpenAI-compatible endpoints.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Is it an API or an App?",
+                                "asked_by": "No Body (@SOntheotherside)",
+                                "a": "API 😎 this is our api url: tarka.rest",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Does this have an Anthropic messages endpoint? I want to use Claude Code.",
+                                "asked_by": "nicollo (@igetduplicates)",
+                                "a": "currently our documented endpoints are OpenAI-compatible Chat Completions and Responses at tarka.rest/v1. are you looking to use it with Claude Code? → gotcha! native Claude Code integration isn't listed in our setup guide yet. OpenCode, Pi and Oh My Pi are supported directly through our CLI. appreciate the feedback 🤝",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "What model/agent is under the hood — is it OpenCode?",
+                                "asked_by": "Krishna Kumar (@krishnakumarjnk)",
+                                "a": "we run our own inference infrastructure. OpenCode is one of the coding agents you can connect to our API 🤝",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Tested: max_tokens is capped at 32768 (32769 returns max_tokens_too_large). Could the docs list full specs (context, max output, modalities, reasoning effort, concurrency)?",
+                                "asked_by": "Donz1n (@donz1n666)",
+                                "a": "genuinely helpful feedback. agreed, you shouldn't have to discover these limits through trial and error. appreciate you testing this! A fix is deployed.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "ZDR? What are the data handling / retention terms?",
+                                "asked_by": "hxki / Yash (@iknow_smth), Bhanwar Singh Shekhawat (@CS_Rathore6969), jaro3th (@jaro3th), Mohit (@imohitmayank), Prabin (@Prab1n_)",
+                                "a": "yes - zero prompt and output retention by default on our own fleet. we keep operational metadata for billing and monitoring. full details: Data handling and zero data retention (tarkahq.com). Prabin also asked about Nepal: we have compute in Nepal and use global infrastructure as well; on our own fleet, prompts and outputs aren't retained by default.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Evaluating Tarka Unlimited (~20B tokens/mo) — can you share the written fair-use policy (RPM/TPM, ban triggers, multi-seat pool behavior), partner/region routing, and ZDR terms?",
+                                "asked_by": "Kanishk Bakshi (@Kanishk_club)",
+                                "a": "hey Kanishk! happy to discuss your workload directly given the volume. we self-host inference, with 5 standard concurrent requests per seat and elastic capacity up to 20. DM me! (Tarka Unlimited fair use policy linked: tarkahq.com/legal/unlimited)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Wow! What are the FUP / fair use details?",
+                                "asked_by": "Subash (@adhikarisubash0)",
+                                "a": "check this out: 5 concurrent requests per seat, no monthly token cap. full details here: Tarka Unlimited fair use policy (tarkahq.com/legal/unlimited).",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "So you're keeping data retention? No ZDR? And if prompts aren't retained, how do you track resale?",
+                                "asked_by": "Jaro (@jaro3th)",
+                                "a": "we don't retain prompts or outputs by default. we keep operational metadata for billing and monitoring. full details on retention and provider policies (tarkahq.com). Raw API resale isn't permitted under our standard fair use policy.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Is inference in Nepal? Do servers / compute reside within Nepal?",
+                                "asked_by": "Avinash (@hardfire), Prabin (@Prab1n_)",
+                                "a": "Yep, we have compute in Nepal but we currently still rely on global infra for best performance.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "I hope you won't disappear after a month or swap the model behind the scenes?",
+                                "asked_by": "Shahid (@shahidcodes)",
+                                "a": "We might swap to a newer checkpoint of DeepSeek - but only after announcing. Join our discord & we are super happy for your feedback!",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "I registered but it says \"Payment under review\" — do I need to do something? How long for approval?",
+                                "asked_by": "Firstname Lastname (@FirstnameL95088)",
+                                "a": "Hey can you DM me your sign up email? It should not usually happen. Sometimes this happens with card-country mismatches. Lmk if you are able to work now. → User: It's resolved, thanks Lukas. You contacted me via email.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "I'm unable to sign up — the email confirmation flow isn't working as expected. (Update: it worked after a retry, and both the original and a friend's flagged account are now activated.)",
+                                "asked_by": "anudeep (@anudeeps0306), Astrozilian (@astrozilian), shubh (@shubh_197)",
+                                "a": "actually, just saw your account was flagged - can you try again and DM me if the problem persists? → anudeep: \"Thank you, it worked! However, the same issue is happening with my friend @shubh_197. Is there a reason their account is being flagged?\" → Lukas: \"@shubh_197 looking into it right now 🫡\" → Lukas (Dec 25, 5:34 PM IST): \"account is now activated, too ✅\"",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Stripe is blocking me from paying (using a US card in Nepal with Australia as location). Is there anything you can do?",
+                                "asked_by": "shyam (@shyam_s43)",
+                                "a": "dipanker (@therealdipanker): haven't heard that before - you're in Nepal right? Wonder if @stripe just flags the IP. (No further official resolution posted in thread.)",
+                                "answered_by": "dipanker (@therealdipanker) — Tarka",
+                                "official": false
+                        },
+                        {
+                                "q": "Why should I trust this / how is it different from other providers?",
+                                "asked_by": "Zensi (@zensidotdev), Sushil Basyal (@sushilbasyal01)",
+                                "a": "fair skepticism! we focus on a single model with a fixed concurrency limit. 5 parallel requests per seat, no monthly token cap. happy to answer any questions :)",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Open weights / open-source angle?",
+                                "asked_by": "sidftw (@sidftw1)",
+                                "a": "this is why i'm so bullish on open weights. the more options builders have, the better.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Do you have to be in Nepal to buy this? Is it really available with Nepali payments?",
+                                "asked_by": "L4X (@arunL4X)",
+                                "a": "Exactly. Nepali payments, unlimited tokens. Can't wait to see what Nepal builds 🇳🇵",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Unlimited DeepSeek pricing in India vs Nepal?",
+                                "asked_by": "Akshay (@akshaytheflash), Moin Khan (@KuttaPaak)",
+                                "a": "रु 1,499 is NPR (Nepal). ₹949/month in India before applicable taxes. $10/month USD.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
+                        },
+                        {
+                                "q": "Compared to OpenScale, is performance more stable? OpenScale is about to expire, very unstable — basically 34 tok/s, can't use long-term. (translated from Chinese)",
+                                "asked_by": "JackXu (@JackXu91037941)",
+                                "a": "No official reply captured yet (checked 4:05 PM IST, Dec 25). Official production stats on record: 62 tok/s P50 / 100 tok/s P95, TTFT 1.3s P50 / 6.3s P95 across the last 1,000 requests; the team says it is working hard on ~70 t/s sustained.",
+                                "answered_by": "—",
+                                "official": false
+                        },
+                        {
+                                "q": "Your website has been broken — I cannot register a new account.",
+                                "asked_by": "Harry X (@harry_x_coder)",
+                                "a": "No official reply captured yet (checked 4:05 PM IST, Dec 25). Related official replies: signup/email-confirmation trouble was handled case-by-case (Lukas asked users to retry / DM signup email), and the docs base-URL/model-ID issues were fixed after being flagged.",
+                                "answered_by": "—",
+                                "official": false
+                        },
+                        {
+                                "q": "Real-world experience: how fast does it feel in practice?",
+                                "asked_by": "Community user report — asitis (@rifeash)",
+                                "a": "i am getting around 40-100 tps comfortably. And i just paid in Nepali Rupees. This is real value.",
+                                "answered_by": "Community report (@rifeash)",
+                                "official": false
+                        }
+                ]
+        };
       const $ = (s, ctx=document) => ctx.querySelector(s);
       const $$ = (s, ctx=document) => Array.from(ctx.querySelectorAll(s));
 
