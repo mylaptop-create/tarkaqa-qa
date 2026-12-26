@@ -790,7 +790,7 @@
   <main>
     <div class="container">
       <section class="hero" aria-labelledby="page-title">
-        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>Compiled from public replies on X · Last checked Dec 26, 2026 · 2:09 PM IST</span></div>
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span>Compiled from public replies on X · Last checked Dec 26, 2026 · 3:52 PM IST</span></div>
         <h1 id="page-title">Tarka Unlimited — Community Q&A</h1>
         <p class="hero-lead">
           A clean summary of questions and official answers from the
@@ -844,7 +844,7 @@
             <div class="post-meta">
               <span>2:12 PM · Dec 24, 2026</span>
               <span class="meta-sep" aria-hidden="true">·</span>
-              <span>45.8K views</span>
+              <span>45.9K views</span>
             </div>
           </div>
 
@@ -1118,7 +1118,7 @@
                         {
                                 "q": "Is there a high-throughput / \"Fast\" variant (300–400+ TPS) on the $10 plan?",
                                 "asked_by": "Galuh Budi (@galuh1300d)",
-                                "a": "this subscription covers DeepSeek V4.1 Flash at $10/month. which Fast variant are you referring to? → Later: we're optimizing for affordable unlimited usage and 70t/s median. curious what workloads you're running at 300–400 TPS?",
+                                "a": "this subscription covers DeepSeek V4.1 Flash at $10/month. which Fast variant are you referring to? → Later: we're optimizing for affordable unlimited usage and 70t/s median. curious what workloads you're running at 300–400 TPS? → @galuh1300d on speed (Dec 26 · 3:14 PM IST): Lukas suggested \"setting reasoning effort to low or switching it off for simpler tasks\".",
                                 "answered_by": "Lukas Himsel (@lukashimsel)",
                                 "official": true
                         },
@@ -1209,7 +1209,7 @@
                         {
                                 "q": "ZDR? What are the data handling / retention terms?",
                                 "asked_by": "hxki / Yash (@iknow_smth), Bhanwar Singh Shekhawat (@CS_Rathore6969), jaro3th (@jaro3th), Mohit (@imohitmayank), Prabin (@Prab1n_), YC (@CCYccyox)",
-                                "a": "yes - zero prompt and output retention by default on our own fleet. we keep operational metadata for billing and monitoring. full details: Data handling and zero data retention (tarkahq.com). Prabin also asked about Nepal: we have compute in Nepal and use global infrastructure as well; on our own fleet, prompts and outputs aren't retained by default. → @CCYccyox asked again (Dec 26 · 12:15 PM IST) about a published ZDR policy/DPA, prompt/output logs, and third-party API routing: retention-off by default and own-fleet inference are covered above; no public DPA has been shared in the thread yet.",
+                                "a": "yes - zero prompt and output retention by default on our own fleet. we keep operational metadata for billing and monitoring. full details: Data handling and zero data retention (tarkahq.com). Prabin also asked about Nepal: we have compute in Nepal and use global infrastructure as well; on our own fleet, prompts and outputs aren't retained by default. → Lukas answered @CCYccyox (Dec 26 · 3:09 PM IST): \"yep! zero data retention by default on our own fleet. no prompt or output logging, no training. we document the exceptions and partner routing here (page he linked in the reply). Tarka unlimited is 100% on our own GPUs with ZDR and no third party.\"",
                                 "answered_by": "Lukas Himsel (@lukashimsel)",
                                 "official": true
                         },
@@ -1305,17 +1305,24 @@
                                 "official": false
                         },
                         {
-                                "q": "Your website has been broken — I cannot register a new account.",
+                                "q": "Your website has been broken — I cannot register a new account. (Update: resolved)",
                                 "asked_by": "Harry X (@harry_x_coder)",
-                                "a": "No official reply captured yet (checked 4:05 PM IST, Dec 25). Related official replies: signup/email-confirmation trouble was handled case-by-case (Lukas asked users to retry / DM signup email), and the docs base-URL/model-ID issues were fixed after being flagged.",
-                                "answered_by": "—",
-                                "official": false
+                                "a": "Lukas (Dec 26 · 3:14 PM IST): \"hey! did you manage to sign up in the meantime? sorry for the trouble\" → Harry: \"Yes, it is okay now, just a little slow.\" Earlier: signup/email-confirmation trouble was handled case-by-case (Lukas asked users to retry / DM their signup email), and the docs base-URL/model-ID issues were fixed after being flagged.",
+                                "answered_by": "Lukas Himsel (@lukashimsel)",
+                                "official": true
                         },
                         {
                                 "q": "Real-world experience: how fast does it feel in practice?",
                                 "asked_by": "Community user report — asitis (@rifeash)",
                                 "a": "i am getting around 40-100 tps comfortably. And i just paid in Nepali Rupees. This is real value.",
                                 "answered_by": "Community report (@rifeash)",
+                                "official": false
+                        },
+                        {
+                                "q": "Signed up, but it feels slow — and some requests failed. Is that generation speed or the wait for the first token?",
+                                "asked_by": "Harry X (@harry_x_coder)",
+                                "a": "No official reply captured yet (checked Dec 26 · 4:05 PM IST). Tarka (@tarkahq) asked whether he was seeing slow generation or a long wait before the first token; Harry: \"Both, it isn't stable, sometimes it is fast, others it is slow, and some requests were failed.\" Related official guidance in the thread: for simpler tasks, set reasoning effort to low or switch it off (Lukas, to @galuh1300d).",
+                                "answered_by": "—",
                                 "official": false
                         }
                 ]
